@@ -1,4 +1,4 @@
-//! Shared types for the clankers TUI crate boundary.
+//! Shared types for terminal-agent TUI boundaries.
 //!
 //! This crate contains types that flow between the TUI rendering layer and
 //! the rest of the application (tools, modes, slash commands, config). It has

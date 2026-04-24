@@ -1,5 +1,5 @@
 //! Leader menu types — thin aliases over `rat_leaderkey` parameterized with
-//! clankers' [`Action`] type.
+//! this crate's [`Action`] type.
 
 use crate::actions::Action;
 
